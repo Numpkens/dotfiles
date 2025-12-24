@@ -1,0 +1,24 @@
+# ~/.config/ghostty/config
+
+# --- Opacity (Still using the key confirmed by the reference documentation) ---
+background-opacity = 0.9
+
+# --- Font and Size (Verified structure) ---
+font-size = 14
+font-family = "Nerd Font"
+
+# --- Theme (CONFIRMED KEY from documentation) ---
+theme = "Rose Pine Moon"
+# === Split Navigation ===
+# Using 'alt' instead of 'opt' for the primary modifier on Linux
+keybind = alt+h=goto_split:left
+keybind = alt+j=goto_split:bottom
+keybind = alt+k=goto_split:top
+keybind = alt+l=goto_split:right
+
+# === New Splits ===
+# Using 'alt' + 'shift'
+keybind = alt+shift+h=new_split:left
+keybind = alt+shift+j=new_split:down
+keybind = alt+shift+k=new_split:up
+keybind = alt+shift+l=new_split:right
