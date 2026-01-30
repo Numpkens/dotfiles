@@ -1,0 +1,28 @@
+{
+  "command": [
+    "/home/djg/go/bin/gopls"
+  ],
+  "enabled": true,
+  "env": {
+    "GOROOT": "/home/djg/.local/opt/go-v1.25.2",
+    "GOPATH": "/home/djg/go",
+    "PATH": "/home/djg/.local/opt/go-v1.25.2/bin:/home/djg/go/bin:$PATH"
+  },
+  "settings": {
+    "gopls": {
+      "ui.completion.usePlaceholders": true,
+      "formatting.gofumpt": true,
+      "ui.diagnostic.staticcheck": true,
+      "analyses": {
+        "unusedparams": true,
+        "unusedvariable": true,
+        "nilness": true,
+        "fieldalignment": true,
+        "shadow": true
+      },
+      "ui.navigation.importShortcut": "Both",
+      "ui.documentation.hoverKind": "FullDocumentation",
+      "ui.completion.completeFunctionCalls": true
+    }
+  }
+}

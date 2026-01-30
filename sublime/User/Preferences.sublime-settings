@@ -1,0 +1,37 @@
+{
+    "color_scheme": "Rosé Pine Moon.sublime-color-scheme",
+    "theme": "Adaptive.sublime-theme",
+    "font_face": "JetBrainsMonoNL Nerd Font Mono",
+    "font_size": 15,
+    "highlight_line": true,
+    "ignored_packages": ["Vintage",
+    ],
+
+    // This section forces the "Neovim" high-contrast look
+    "colors": {
+        "background": "#0a0a0c",       // Deep black background
+        "guide": "#2f334d",            // Dim blue for far-away lines
+        "active_guide": "#ffffff",     // PURE WHITE for the current scope
+        "stack_guide": "#7aa2f7",      // Bright blue for the parent scope
+        "caret": "#00ffff",             // Cyan horizontal cursor
+    },
+
+    "draw_indent_guides": true,
+    "indent_guide_options": ["draw_active", "draw_normal", "solid"],
+    "highlight_active_indent_guide": true,
+
+    // Bold Horizontal Underline
+    "caret_style": "underline",
+    "caret_extra_width": 6,
+    "caret_extra_bottom": 4,
+    "block_caret": false,
+    "index_files": true,
+    // Stops the "Close one, close all" behavior
+    "close_windows_when_empty": false,
+    "hot_exit": "disabled", 
+    "remember_open_files": true,
+    
+    // Forces everything into the current window
+    "open_files_in_new_window": "never",
+    "open_folders_in_new_window": "never",
+}

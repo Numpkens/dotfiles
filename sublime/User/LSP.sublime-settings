@@ -1,0 +1,31 @@
+// Settings in here override those in "LSP/LSP.sublime-settings"
+{
+	
+  "command": [
+    "/home/djg/go/bin/gopls"
+  ],
+  "enabled": true,
+  "env": {
+    "PATH": "/usr/local/go/bin:/home/djg/go/bin:$PATH",
+    "GOROOT": "/usr/local/go",
+    "GOPATH": "/home/djg/go"
+  },
+  "settings": {
+    "gopls": {
+      "ui.completion.usePlaceholders": true,
+      "formatting.gofumpt": true,
+      "ui.diagnostic.staticcheck": true,
+      "analyses": {
+        "unusedparams": true,
+        "unusedvariable": true,
+        "nilness": true,
+        "fieldalignment": true,
+        "shadow": true
+      },
+      "ui.navigation.importShortcut": "Both",
+      "ui.documentation.hoverKind": "FullDocumentation",
+      "ui.completion.completeFunctionCalls": true
+    }
+  }
+}
+

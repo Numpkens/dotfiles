@@ -43,3 +43,6 @@ alias lt='ls --tree'
 
 # Generated for envman. Do not edit.
 [ -s "$HOME/.config/envman/load.sh" ] && source "$HOME/.config/envman/load.sh"
+alias subl='subl -a'
+export PATH=$HOME/.nimble/bin:$PATH
+export PATH="$PATH:$HOME/Projects/scripts"

@@ -1,0 +1,25 @@
+{
+    "shell_configs": [
+        {
+            "name": "Terminus",
+            "cmd": ["/bin/zsh", "-l"],
+            "env": {},
+            "enable": true,
+            "platforms": ["linux", "osx"]
+        }
+    ],
+    "default_config": {
+        "linux": "Terminus",
+        "osx": "Terminus"
+    },
+    "font_face": "JetBrainsMonoNL Nerd Font Mono",
+    "font_size": 13,
+    "theme": "enki_tokyo_night",
+    "keybindings": [
+        { 
+            "keys": ["alt+k"], 
+            "command": "terminus_return_focus_to_view" 
+        }
+    ]
+}
+

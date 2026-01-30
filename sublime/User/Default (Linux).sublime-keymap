@@ -1,0 +1,12 @@
+[
+    { "keys": ["ctrl+alt+t"], "command": "toggle_terminus_panel", "args": { "panel_name": "Terminus" } },
+    { "keys": ["alt+m"], "command": "toggle_minimap" },
+
+  { 
+        "keys": ["alt+k"], 
+        "command": "focus_group", 
+        "args": { "group": 0 },
+        "keys": ["ctrl+f1"], "command": "prompt_select_workspace",
+        "keys": ["alt+p"], "command": "prompt_select_workspace" 
+    }
+]
